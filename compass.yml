@@ -1,0 +1,16 @@
+name: PsDataFactory
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/4f54212b-7ab2-40e2-bc3e-85b92e4d4f01
+description: PsDataFactory is a PowerShell module to generate DataFactory pipelines and datasets.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/In-Pro-Org/PsDataFactory
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
